@@ -1463,6 +1463,11 @@ repositories:
         name: 黄宁
         organization: ''
         email: huangning2@supermap.com
+      - gitee_id: zhouqinsm
+        gitcode_id: zqatsm
+        name: 周芹
+        organization: ''
+        email: zhouqin@supermap.com
   - repo:
       - opengauss/oGRAC
       - opengauss/oGRAC_dev
