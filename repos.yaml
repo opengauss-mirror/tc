@@ -74,6 +74,11 @@ repositories:
   description: "openGauss memory workload"
   protected_branches: []
   type: public
+- name: skills
+  description: "openGauss skills"
+  protected_branches:
+    - master
+  type: public
 - name: openGauss-connector-go-pq
   description: "openGauss go pq connector"
   protected_branches:

@@ -1689,6 +1689,54 @@ repositories:
         organization: huawei
         email: songshixaun@huawei.com
   - repo:
+      - opengauss/skills
+    committers:
+      - gitee_id: ywzq1161327784
+        gitcode_id: ywzq1161327784
+        name: 窦欣
+        organization: huawei
+        email: douxin5@huawei.com
+      - gitee_id: libiao2024
+        gitcode_id: libiao2024
+        name: 李标
+        organization: ''
+        email: 1102510224@qq.com
+      - gitee_id: jcp0578
+        gitcode_id: jcp0578
+        name: 季晨鹏
+        organization: ""
+        email: jcp0578@gmail.com
+      - gitee_id: superblaker
+        gitcode_id: superlchf
+        name: 柳长沣
+        organization: ""
+        email: superlchf@qq.com
+      - gitee_id: totaj
+        gitcode_id: totaj
+        name: 彭炯
+        organization: huawei
+        email: pengjiong1@huawei.com
+      - gitee_id: ""
+        gitcode_id: muyulinzhong
+        name: 宋世轩
+        organization: huawei
+        email: songshixaun@huawei.com
+      - gitee_id: wlff123
+        gitcode_id: wlff234
+        name: 吴龙飞
+        organization: huawei
+        email: wulf234@163.com
+      - gitee_id: shirley_zhengx
+        gitcode_id: shirley_zhengx
+        name: 郑雪
+        organization: huawei
+        email: zhengxue6@huawei.com
+      - gitee_id: congzhou2603
+        gitcode_id: congzhou2603
+        name: 周聪
+        organization: huawei
+        email: zhoucong42@huawei.com
+  - repo:
       - opengauss/openGauss-MemoryWorkload
     committers:
       - gitee_id: wlff123
