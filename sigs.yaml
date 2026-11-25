@@ -84,6 +84,7 @@ sigs:
   - openGauss-DBMind
   - oG-Memory
   - openGauss-MemoryWorkload
+  - skills
 - name: GIS
   repositories:
   - Yukon

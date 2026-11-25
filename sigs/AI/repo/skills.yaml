@@ -1,0 +1,6 @@
+name: skills
+description: openGauss skills
+type: public
+branches:
+  - name: master
+    type: protected
