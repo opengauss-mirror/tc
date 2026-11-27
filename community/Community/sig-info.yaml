@@ -331,3 +331,41 @@ repositories:
         name: 刘勇
         organization: ''
         email: 925339056@qq.com
+        
+  - repo:
+      - openGauss/oGMemory
+      - opengauss/openGauss-DBMind
+      - opengauss/openGauss-server
+      - opengauss/CBB
+      - opengauss/CM
+      - opengauss/DCC
+      - opengauss/DMS
+      - opengauss/DSS
+      - opengauss/mcp-opengauss
+      - opengauss/neon
+      - opengauss/oGRecorder
+      - opengauss/spq_plugin_v2
+      - opengauss/openGauss-connector-jdbc
+      - opengauss/openGauss-connector-python-psycopg2
+      - opengauss/openGauss-GaussMaster
+      - opengauss/Plugin
+      - opengauss/oGRAC
+      - opengauss/debezium
+      - opengauss/openGauss-migration-portal
+      - opengauss/openGauss-tools-chameleon
+      - opengauss/openGauss-connector-odbc
+      - opengauss/openGauss-tools-datachecker-performance
+      - opengauss/openGauss-third_party
+      - opengauss/Yat
+      - opengauss/docs
+      - opengauss/openGauss-workbench
+      - opengauss/oGRAC-docs
+      - opengauss/DCF
+      - opengauss/openGauss-connector-go-pq
+      - opengauss/compatibility-assessment
+    committers:
+      - gitee_id: chendong76
+        gitcode_id: chendong76
+        name: 陈栋
+        organization: ''
+        email: chendong76@huawei.com      
