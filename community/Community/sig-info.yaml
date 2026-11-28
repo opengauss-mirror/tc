@@ -363,6 +363,10 @@ repositories:
       - opengauss/DCF
       - opengauss/openGauss-connector-go-pq
       - opengauss/compatibility-assessment
+      - opengauss/examples
+      - opengauss/skills
+      - opengauss/website
+      - opengauss/openGauss-OM
     committers:
       - gitee_id: chendong76
         gitcode_id: chendong76
