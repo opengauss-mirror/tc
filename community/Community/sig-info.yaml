@@ -333,7 +333,7 @@ repositories:
         email: 925339056@qq.com
         
   - repo:
-      - openGauss/oGMemory
+      - opengauss/oGMemory
       - opengauss/openGauss-DBMind
       - opengauss/openGauss-server
       - opengauss/CBB
