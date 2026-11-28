@@ -368,6 +368,7 @@ repositories:
       - opengauss/website
       - opengauss/openGauss-OM
       - opengauss/tc
+      - opengauss/oGRAC-common-tools
     committers:
       - gitee_id: chendong76
         gitcode_id: chendong76
