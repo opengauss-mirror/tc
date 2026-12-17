@@ -79,6 +79,16 @@ repositories:
   protected_branches:
     - master
   type: public
+- name: openGauss-milvus-go-sdk
+  description: "openGauss Milvus-compatible Go SDK"
+  protected_branches:
+    - master
+  type: public
+- name: openGauss-milvus-java-sdk
+  description: "openGauss Milvus-compatible Java SDK"
+  protected_branches:
+    - master
+  type: public
 - name: openGauss-connector-go-pq
   description: "openGauss go pq connector"
   protected_branches:

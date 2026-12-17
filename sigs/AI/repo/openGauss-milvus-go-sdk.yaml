@@ -1,0 +1,6 @@
+name: openGauss-milvus-go-sdk
+description: openGauss Milvus-compatible Go SDK
+type: public
+branches:
+  - name: master
+    type: protected

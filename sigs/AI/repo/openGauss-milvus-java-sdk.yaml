@@ -1,0 +1,6 @@
+name: openGauss-milvus-java-sdk
+description: openGauss Milvus-compatible Java SDK
+type: public
+branches:
+  - name: master
+    type: protected
