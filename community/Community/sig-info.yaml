@@ -128,6 +128,8 @@ repositories:
       - opengauss/skills
       - opengauss/oGMemory
       - opengauss/openGauss-MemoryWorkload
+      - opengauss/openGauss-milvus-go-sdk
+      - opengauss/openGauss-milvus-java-sdk
     committers:
       - gitee_id: jcp0578
         gitcode_id: jcp0578

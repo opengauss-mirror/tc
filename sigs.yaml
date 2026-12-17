@@ -85,6 +85,8 @@ sigs:
   - oG-Memory
   - openGauss-MemoryWorkload
   - skills
+  - openGauss-milvus-go-sdk
+  - openGauss-milvus-java-sdk
 - name: GIS
   repositories:
   - Yukon
